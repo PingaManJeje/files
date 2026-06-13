@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:11,Win Sports
+http://190.83.15.112:8000/play/a03q/index.m3u8
+#EXTINF:0,FOX
+http://190.61.34.164:8000/play/a04p/index.m3u8
+#EXTINF:0,FOX
+http://190.61.34.164:8000/play/a04j/index.m3u8
+#EXTINF:0,DSports
+http://38.188.48.83:8000/play/a005/index.m3u8
+#EXTINF:0,Win Sports
+http://200.59.188.3:8000/play/a192
+#EXTINF:0,Win Sports
+http://200.59.188.3:8000/play/a03y
+#EXTINF:0,DSports
+http://200.59.188.3:8000/play/a0xe
+#EXTINF:0,FOX
+http://167.250.223.26:9998/play/a064/index.m3u8
+#EXTINF:0,FOX
+http://167.250.223.26:9998/play/a063/index.m3u8
+#EXTINF:0,Tigo Sports
+http://167.250.223.26:9998/play/a05o/index.m3u8
